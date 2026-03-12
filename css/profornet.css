@@ -1,0 +1,45 @@
+@font-face{font-family:profornet;src:url(../fonts/profornet.eot?3g7yy4); font-display:block; src:url(../fonts/profornet.eot?3g7yy4#iefix) format('embedded-opentype'),url(../fonts/profornet.woff?3g7yy4) format('woff'),url(../fonts/profornet.svg?3g7yy4#profornet) format('svg');font-weight:400;font-style:normal}[class*=" profornet-"],[class^=profornet-]{font-family:profornet!important;speak:none;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.profornet-alarm:before{content:"\e900"}.profornet-arama:before{content:"\e901"}.profornet-asagi:before{content:"\e902"}.profornet-asagi-bold:before{content:"\e903"}.profornet-at:before{content:"\e904"}.profornet-ayarlar:before{content:"\e905"}.profornet-behance:before{content:"\e906"}.profornet-detay:before{content:"\e907"}.profornet-detay-yatay:before{content:"\e908"}.profornet-doc:before{content:"\e909"}.profornet-ekle:before{content:"\e90a"}.profornet-ekle-bold:before{content:"\e90b"}.profornet-eposta:before{content:"\e90c"}.profornet-eposta-bold:before{content:"\e90d"}.profornet-ev:before{content:"\e90e"}.profornet-facebook:before{content:"\e90f"}.profornet-fax:before{content:"\e910"}.profornet-gizle:before{content:"\e911"}.profornet-goster:before{content:"\e912"}.profornet-harici-link:before{content:"\e913"}.profornet-harici-link-bold:before{content:"\e914"}.profornet-hata:before{content:"\e915"}.profornet-indir:before{content:"\e916"}.profornet-instagram:before{content:"\e917"}.profornet-jpg:before{content:"\e918"}.profornet-kalem:before{content:"\e919"}.profornet-kalp:before{content:"\e91a"}.profornet-kamera:before{content:"\e91b"}.profornet-kapat:before{content:"\e91c"}.profornet-kapat-bold:before{content:"\e91d"}.profornet-konum:before{content:"\e91e"}.profornet-link:before{content:"\e91f"}.profornet-linkedin:before{content:"\e920"}.profornet-lokasyon:before{content:"\e921"}.profornet-menu:before{content:"\e922"}.profornet-messenger:before{content:"\e923"}.profornet-mobil:before{content:"\e924"}.profornet-mobil-bold:before{content:"\e925"}.profornet-onay-bold:before{content:"\e926"}.profornet-pdf:before{content:"\e927"}.profornet-pinterest:before{content:"\e928"}.profornet-play:before{content:"\e929"}.profornet-ppt:before{content:"\e92a"}.profornet-rar:before{content:"\e92b"}.profornet-saat:before{content:"\e92c"}.profornet-sag:before{content:"\e92d"}.profornet-skype:before{content:"\e92e"}.profornet-sol:before{content:"\e92f"}.profornet-takvim:before{content:"\e930"}.profornet-telefon:before{content:"\e931"}.profornet-telefon-bold:before{content:"\e932"}.profornet-tiff:before{content:"\e933"}.profornet-twitter:before{content:"\e934"}.profornet-whatsapp:before{content:"\e935"}.profornet-xls:before{content:"\e936"}.profornet-xml:before{content:"\e937"}.profornet-yildiz:before{content:"\e938"}.profornet-yon:before{content:"\e939"}.profornet-youtube:before{content:"\e93a"}.profornet-yukari:before{content:"\e93b"}.profornet-yukle:before{content:"\e93c"}.profornet-yukleme:before{content:"\e93d"}.profornet-zip:before{content:"\e93e"}
+li{
+    list-style: none;
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+figure{
+    margin: 0;
+}
+header{
+    width: 100%;
+}
+body{
+    margin: 0;
+}
+a,p,h1,h2,h3,h4,h5,h6,span,strong,time,li{
+    font-family: 'Roboto', sans-serif;
+}
+a,p,h1,h2,h3,h4,h5,h6,span,strong,time{
+    margin: 0;
+}
+a{
+    display: block;
+    text-decoration: none;
+}
+p{
+    margin: 0;
+}
+h2{
+    margin: 0;
+}
+h3{
+    margin: 0;
+}
+h4{
+    margin: 0;
+}
+h5{
+    margin: 0;
+}
+h6{
+    margin: 0;
+}

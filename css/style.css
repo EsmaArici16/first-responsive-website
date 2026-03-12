@@ -1,0 +1,364 @@
+
+.px1200{
+	width: 1200px;
+	margin:auto;
+}
+.header-ust{
+	display: flex;
+	align-items: center;	
+	justify-content:space-between;
+	margin-top: 30px;
+	
+}
+.header-ust-icerik{
+	display: flex;
+	align-items: center;	
+}
+#icon{
+	color: white;
+}
+.header-ust-main{
+	background-color:#70513e;
+	height:40px;
+}
+.header-ust-text{
+	color:white;
+	display: flex;
+	align-items: center;
+	margin-top: 7px;
+}
+.header-ust-icerik li{
+	margin-right:20px;
+	margin-top: 10px;
+}
+.header-ust-icerik li:last-child{
+	margin-right:0px;
+}
+.header-alt-text{
+	color: black;
+	font-size: 20px;
+	margin-right: 20px;
+}
+.header-alt-ul li:last-child{
+	margin-right:0px;
+}
+
+.profornet-arama{
+	color:white;
+	background: #acacac;
+	border-radius: 50%;
+	padding: 10px;
+	margin-left: 60px;
+	
+}
+.header-alt{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	
+}
+.header-alt-ul{
+	display: flex;
+	align-items: center;
+}
+.header-alt-yan{
+	display: flex;
+	align-items: center;
+}
+.header-alt-logo{
+	margin: 10px 0px;
+}
+.banner{
+	background-image: url("../images/picture.gif");
+	height: 500px;
+	width: 100%;
+	position: absolute;
+}
+.main-ust p {
+	font-family: "Playfair Display", serif;
+	position: relative;
+	text-align:center;
+	font-size: 18px;
+	color: white;
+	
+}
+.main-ust h1 {
+	font-family: "Playfair Display", serif;
+	position: relative;
+	text-align:center;
+	font-size: 48px;
+	color: white;
+}
+.slider-text{
+}
+.main-orta{
+	height:530px;
+	background: white;
+	position: relative;
+}
+.main-orta-p{
+	width:500px;
+	align-items: center;
+}
+.main-orta p{
+	text-align: center;
+	font-family: "Playfair Display", serif;
+}
+.main-orta h3{
+	font-family: "Playfair Display", serif;
+	text-align: center;
+	font-size:30px;
+	margin-top: 60px;
+	color: #8c654d;
+}
+.main-orta h1{
+	font-family: "Playfair Display", serif;
+	font-size:70px;
+}
+.main-orta-div1{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.main-orta-div3{
+	height: 405px;
+	width: 270px;
+	background: #acacac;
+}
+.main-orta-div4{
+	height: 405px;
+	width: 270px;
+	background: #acacac;
+	margin-left: 20px;
+}
+.main-orta-div2{
+	display: flex;
+	margin-top: 60px;
+}
+.main-orta{
+	display: flex;
+	justify-content: space-between;
+}
+.buton{
+background-color: #8c654d; 
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 30px;
+  margin-top: 30px;
+}
+.profornet-yildiz{
+	margin: 10px 0px;
+	color: #8c654d;
+}
+.image1{
+}
+.image2{
+	color: #787878;
+}
+.main-alt{
+	height:530px;
+	background: #333333;
+	position: relative;
+}
+.main-alt-p{
+	width:500px;
+	align-items: center;
+}
+.main-alt p{
+	text-align: center;
+	font-family: "Playfair Display", serif;
+	color: white;
+}
+.main-alt h3{
+	font-family: "Playfair Display", serif;
+	text-align: center;
+	font-size:30px;
+	margin-top: 60px;
+	color: #8c654d;
+}
+.main-alt h1{
+	font-family: "Playfair Display", serif;
+	font-size:70px;
+	color: #7d5c48;
+}
+.main-alt-div1{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.main-alt-div3{
+	height: 405px;
+	width: 270px;
+	background: #acacac;
+}
+.sayfa-img{
+	height: 405px;
+	width: 270px;
+	background: #acacac;
+	margin-left: 20px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.main-alt-div2{
+	display: flex;
+	margin-top: 60px;
+}
+.banner-main{
+	position: relative;
+	height: 500px;
+}
+.main-alt{
+	display: flex;
+	justify-content: space-between;
+   
+}
+.main-ana-alt{
+	height: 530px;
+	width: 100%;
+	position:relative;
+	background:#333333;
+}
+
+.footer-ust{
+	background: #231f20;
+	height:300px;
+	width: 100%;
+	position: relative;
+	display: flex;
+	
+}
+.footer-ust ul{
+	display: flex;
+	margin-top: 30px;
+	display: flex;
+	margin-top: 30px;
+}
+.footer-ust-p{
+	color: #8c654d;
+	font-size: 20px;
+}
+.footer-ust-i{
+	border:2px solid #8c654d;
+	background: transparent;
+	height: 30px;
+	width: 210px;
+	margin-right: 20px;
+}
+.footer-ust-i:last-child{
+}
+.footer-orta{
+	background: #8c654d;
+	height:200px;
+	width: 100%;
+	position: relative;
+}
+.footer-alt{
+	background: white;
+	height:90px;
+	width: 100%;
+	display: flex;
+	position: relative;
+}
+.kaydol1{
+	display: flex;
+	margin-top: 20px;
+	border:2px solid #8c654d;
+	background: transparent;
+	height: 30px;
+	width: 70px;
+	color: #8c654d;
+}
+.footer-ust-2div{
+	display: flex;
+	justify-content: space-between;
+}
+.kaydol1:hover{
+	background: #333333;
+}
+.abonelik{
+	color: #8c654d;
+}
+.footer-orta-h1{
+	font-size: 30px;
+	color: white;
+}
+.footer-orta-p2{
+	font-size: 16px;
+	color: white;
+}
+.profornet-telefon{
+	font-size: 60px;
+	color: white;
+	margin-right: 20px;
+}
+.profornet-eposta{
+	font-size: 60px;
+	color: white;
+	margin-right: 20px;
+}
+.footer-orta-telefon1{
+	color: white;
+}
+.footer-orta-telefon2{
+	color: white;
+	
+}
+.footer-orta-eposta1{
+	color: white;
+}
+.footer-orta-eposta2{
+	color: white;
+}
+.footer-orta-buyuk{
+	display: flex;
+	justify-content: space-between;
+	padding: 60px 0;
+}
+.footer-tel{
+	display: flex;
+}
+.footer-posta{
+	display: flex;
+}
+.footer-alt-icerik{
+	display: flex;	
+}
+#icon1{
+	color: #333333;
+	font-size: 20px;
+	margin-right: 15px;
+}
+.footer-alt-icerik li:last-child{
+	margin-right:0px;
+}
+.footer-alt-buyuk{
+	display: flex;
+	justify-content: space-between;
+}
+.footer-alt-icon{
+	display: flex;
+}
+#footer-icerik-text{
+	color: #333333;
+	margin-right: 35px;
+}
+.footer-enalt{
+	display: flex;
+}
+.footer-enanlt-1{
+	display: flex;
+	align-items: center;
+}
+.footer-enalt-2{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}

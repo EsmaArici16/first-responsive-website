@@ -1,0 +1,719 @@
+@media screen and (min-width:180px) and (max-width:559px){
+.header{
+    width: 100%;
+    height: auto;
+}
+.header figure{
+    width: 100%;
+    padding: 0;
+}
+.header figure > img{
+    display: table;
+    margin: 20px auto;
+}
+.arrow-up{
+    left: 46%;
+}
+.header nav{
+    margin: 0;
+    width: 100%;
+}
+.header ul{
+    line-height: 23px;
+}
+.header li{
+    float: none;
+    width: 100%;
+}
+.header nav > ul > li > a{
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #2d3135;
+}
+.header nav > ul > li{
+    padding: 0;
+}
+.header_icon{
+    float: left;
+    width: 100%;
+    margin: 20px 0;
+}
+.header_icon li{
+    border: none;
+    float: left;
+    width: 14%;
+    padding: 20px;
+    text-align: center;
+}
+.header_icon li:last-child{
+    border: none;
+}
+.header_icon span{
+    top: 5px;
+    font-size: 11px;
+    right: 30px;
+}
+.slider-text{
+    margin-left: 50px;
+    width: 100%;
+}
+.slider-text h1{
+    max-width: 330px;
+}
+.haberler_icerik{
+    width: 100%;
+    height: auto;
+}
+.haberler{
+    height: auto;
+}
+.haberler_icerik p{
+    float: left;
+    display: none;
+    font-size: 15px;
+}
+.haberler_icerik h2{
+    margin-left: 25px;
+    display: table;
+    margin: auto;
+    float: none;
+}
+.haberler_icerik a{
+    float: right;
+    font-size: 15px;
+    margin: 0;
+    display: none;
+}
+.haberler_icerik > ul > li > p{
+    display: block;
+}
+.haberler_icerik > ul > li > a{
+    display: block;
+}
+.haberler_icerik > ul{
+    display: table;
+    margin: auto;
+    float: none;
+}
+.hakkimizda{
+    width: 100%;
+    margin-bottom: 60px;
+}
+.hakkimizda li:first-child{
+    width: 100%;
+}
+.hakkimizda li{
+    width: 100%;
+}
+.hakkimizda li:first-child > img{
+    width: 100%;
+}
+.hakkimizda ul{
+    width: 100%;
+}
+.hakkimizda-icerik{
+    width: 100%;
+}
+.hakkimizda p{
+    margin: 10px 20px;
+}
+.hakkimizda h4{
+    margin-left: 20px;
+}
+.hakkimizda h5{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.about-label{
+    margin-left: 20px;
+}
+.hakkimizda-haberler img{
+    width: auto!important;
+}
+.hakkimizda_haberler-icerik{
+    width: 60%;
+    float: left;
+}
+.hakkimizda_haberler-icerik p{
+    width: auto;
+    float: left;
+    margin-left: 0;
+}
+.hakkimizda-haberler li{
+    margin-left: 20px;
+    width: 50%!important;
+}
+.hizmetler_icerik{
+    width: 100%;
+}
+.hizmetler_şekil1{
+    left: 35%;
+    top: 31%;
+}
+.hizmetler_şekil2{
+    left: 35%;
+    top: 52%;
+}
+.hizmetler_şekil3{
+    left: 35%;
+    top: 73%;
+}
+.hizmetler_icerik li{
+    width: 50%;
+}
+.calisanlar{
+    width: 100%;
+}
+.calisanlar li{
+    width: 33%;
+    margin-right: 0;
+}
+.calisanlar li img{
+    width: 100%;
+}
+.calisanlar-sosyal li{
+    width: auto;
+    margin: 0 15px 0 0!important;
+}
+.calisanlar h3{
+    font-size: 29px;
+    height: 62px;
+}
+.calisanlar-cizgisol{
+    left: 3%;
+}
+.calisanlar-cizgisag{
+    left: 61%;
+}
+.calisanlar-sosyal li:last-child{
+    margin: 0!important;
+}
+.diamond-shape{
+    width: 30px;
+    height: 30px;
+}
+.item-count{
+    height: 30px;
+}
+.calisanlar-sosyal i{
+    font-size: 15px;
+}
+.gorusler_icerik{
+    width: 100%;
+    padding: 40px 0;
+}
+.gorusler_icerik h3{
+    font-size: 30px;
+    margin: 30px;
+}
+.portfoy_tag li{
+    padding: 5px 4px;
+    margin-right: 5px;
+    font-size: 15px;
+}
+.portfoy_img-text{
+    margin-top: 10px;
+}
+.portfoy_img li{
+    width: 50%;
+}
+.diger_icerik{
+    width: 100%;
+}
+.diger_icerik img{
+    margin: 0;
+    width: 100%;
+}
+.diger_icerik-text{
+    margin-top: 20px;
+    padding: 0 20px;
+}
+.diger_icerik h2{
+    font-size: 25px;
+}
+.markalar_icerik{
+    width: 100%;
+}
+.markalar_icerik li{
+    width: 100%;
+    padding: 0;
+    border: none;
+    float: none;
+    height: auto;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f1f1f1;
+}
+.markalar_icerik img{
+    width: 100%;
+    line-height: 30px;
+}
+.markalar_icerik ul{
+    border: none;
+    padding: 20px;
+    background: #fff;
+}
+.markalar_icerik i{
+    display: table;
+    margin: auto;
+}
+.iletisim_icerik{
+    width: 100%;
+}
+.iletisim_form{
+    width: 100%;
+}
+.iletisim_form input{
+    width: 90%;
+    display: table;
+    margin: 10px auto;
+    float: none;
+}
+#name {
+    border-right: 1px solid;
+}
+#name::placeholder{
+    border-right: none;
+}
+.iletisim_form textarea{
+    width: 90%;
+    display: table;
+    margin: auto;
+    float: none;
+}
+#email{
+    border-left: 1px solid;
+}
+.footer_ust-icerik{
+    width: 100%;
+}
+.footer_ust-icerik li{
+    float: none;
+    width: 90%;
+    display: table;
+    margin: 20px auto;
+}
+.footer_ust-icerik li:last-child{
+    margin: auto;
+}
+.footer_ust-icerik strong{
+    margin: 0;
+}
+.footer_ust-blog li{
+    margin: auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.footer_ust-blog strong{
+    width: 260px;
+}
+.footer_ust-blog span{
+    width: 260px;
+}
+.footer_ust-twitter p{
+    width: 260px;
+}
+.hakkimizda-haberler li{
+    width: 90%!important;
+}
+.footer_ust-icerik button{
+    right: 20px;
+}
+.footer-tag li{
+    float: left;
+    width: auto;
+    margin-right: 5px;
+    margin-top: 0;
+}
+.footer-tag li:nth-child(6){
+    margin: auto;
+    margin-right: 5px;
+}
+.footer_alt-icerik{
+    width: 100%;
+}
+.footer_alt{
+    height: auto;
+}
+.footer_alt-icerik p{
+    padding: 0;
+    border: none;
+    display: table;
+    margin: auto;
+    float: none;
+}
+
+.footer_alt-sosyal{
+    display: table;
+    margin: auto;
+    float: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+@media screen and (min-width:560px) and (max-width:1024px){
+    .header{
+        width: 100%;
+        height: auto;
+    }
+    .header figure{
+        width: 100%;
+        padding: 0;
+    }
+    .header figure > img{
+        display: table;
+        margin: 20px auto;
+    }
+    .arrow-up{
+        left: 46%;
+    }
+    .header nav{
+        margin: 0;
+        width: 100%;
+    }
+    .header ul{
+        line-height: 23px;
+    }
+    .header li{
+        float: none;
+        width: 100%;
+    }
+    .header nav > ul > li > a{
+        text-align: center;
+        padding: 10px 0;
+        border-bottom: 1px solid #2d3135;
+    }
+    .header nav > ul > li{
+        padding: 0;
+    }
+    .header_icon{
+        float: left;
+        width: 100%;
+        margin: 20px 0;
+    }
+    .header_icon li{
+        border: none;
+        float: left;
+        width: 15%;
+        padding: 20px;
+        text-align: center;
+    }
+    .header_icon li:last-child{
+        border: none;
+    }
+    .header_icon span{
+        top: 5px;
+        font-size: 11px;
+        right: 30px;
+    }
+    .slider-text{
+        margin-left: 50px;
+        width: 100%;
+    }
+    .slider-text h1{
+        max-width: 330px;
+    }
+    .haberler_icerik{
+        width: 100%;
+        height: auto;
+    }
+    .haberler{
+        height: auto;
+    }
+    .haberler_icerik p{
+        float: left;
+        display: none;
+        font-size: 15px;
+    }
+    .haberler_icerik h2{
+        margin-left: 25px;
+        display: table;
+        margin: auto;
+        float: none;
+    }
+    .haberler_icerik a{
+        float: right;
+        font-size: 15px;
+        margin: 0;
+        display: none;
+    }
+    .haberler_icerik > ul > li > p{
+        display: block;
+    }
+    .haberler_icerik > ul > li > a{
+        display: block;
+    }
+    .haberler_icerik > ul{
+        display: table;
+        margin: auto;
+        float: none;
+    }
+    .hakkimizda{
+        width: 100%;
+        margin-bottom: 60px;
+    }
+    .hakkimizda li:first-child{
+        width: 100%;
+    }
+    .hakkimizda li{
+        width: 100%;
+    }
+    .hakkimizda li:first-child > img{
+        width: 100%;
+    }
+    .hakkimizda ul{
+        width: 100%;
+    }
+    .hakkimizda-icerik{
+        width: 100%;
+    }
+    .hakkimizda p{
+        margin: 10px 20px;
+    }
+    .hakkimizda h4{
+        margin-left: 20px;
+    }
+    .hakkimizda h5{
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    .about-label{
+        margin-left: 20px;
+    }
+    .hakkimizda-haberler img{
+        width: auto!important;
+    }
+    .hakkimizda_haberler-icerik{
+        width: 65%;
+        float: left;
+    }
+    .hakkimizda_haberler-icerik p{
+        width: auto;
+        float: left;
+        margin-left: 0;
+    }
+    .hakkimizda-haberler li{
+        margin-left: 20px;
+        width: 47%!important;
+        float: left;
+    }
+    .hizmetler_icerik{
+        width: 100%;
+    }
+    .hizmetler_şekil1{
+        display: none;
+    }
+    .hizmetler_şekil2{
+        display: none;
+    }
+    .hizmetler_şekil3{
+        display: none;
+    }
+    .hizmetler_icerik li{
+        width: 33%;
+    }
+    .calisanlar{
+        width: 100%;
+    }
+    .calisanlar li{
+        width: 33%;
+        margin-right: 0;
+    }
+    .calisanlar li img{
+        width: 100%;
+    }
+    .calisanlar-sosyal li{
+        width: auto;
+        margin: 0 20px 0 0!important;
+    }
+    .calisanlar-sosyal li:last-child{
+        margin: 0!important;
+    }
+    .diamond-shape{
+        width: 30px;
+        height: 30px;
+    }
+    .item-count{
+        height: 30px;
+    }
+    .calisanlar-sosyal i{
+        font-size: 15px;
+    }
+    .gorusler_icerik{
+        width: 100%;
+        padding: 40px 0;
+    }
+    .gorusler_icerik h3{
+        font-size: 30px;
+        margin: 30px;
+    }
+    .portfoy_tag li{
+        padding: 5px 4px;
+        margin-right: 5px;
+        font-size: 15px;
+    }
+    .portfoy_img-text{
+        margin-top: 10px;
+    }
+    .portfoy_img li{
+        width: 50%;
+    }
+    .diger_icerik{
+        width: 100%;
+    }
+    .diger_icerik img{
+        margin: 0;
+        width: 100%;
+    }
+    .diger_icerik-text{
+        margin-top: 20px;
+        padding: 0 20px;
+        max-width: none;
+    }
+    .diger_icerik h2{
+        font-size: 30px;
+    }
+    .markalar_icerik{
+        width: 100%;
+    }
+    .markalar_icerik li{
+        width: 100%;
+        padding: 0;
+        border: none;
+        float: none;
+        height: auto;
+        margin-bottom: 10px;
+        padding: 10px;
+        background: #f1f1f1;
+    }
+    .markalar_icerik img{
+        width: 100%;
+        line-height: 30px;
+    }
+    .markalar_icerik ul{
+        border: none;
+        padding: 20px;
+        background: #fff;
+    }
+    .markalar_icerik i{
+        display: table;
+        margin: auto;
+    }
+    .iletisim_icerik{
+        width: 100%;
+    }
+    .iletisim_form{
+        width: 100%;
+    }
+    .iletisim_form input{
+        width: 90%;
+        display: table;
+        margin: 10px auto;
+        float: none;
+    }
+    #name {
+        border-right: 1px solid;
+    }
+    #name::placeholder{
+        border-right: none;
+    }
+    .iletisim_form textarea{
+        width: 90%;
+        display: table;
+        margin: auto;
+        float: none;
+    }
+    #email{
+        border-left: 1px solid;
+    }
+    .footer_ust-icerik{
+        width: 100%;
+    }
+    .footer_ust-icerik li{
+        float: none;
+        width: 90%;
+        display: table;
+        margin: 20px auto;
+    }
+    .footer_ust-icerik li:last-child{
+        margin: auto;
+        width: 50%;
+    }
+    .footer_ust-icerik strong{
+        margin: 0;
+    }
+    .footer_ust-blog li{
+        margin: auto;
+        width: 50%;
+        margin-bottom: 20px;
+        float: left;
+    }
+    .footer_ust-blog strong{
+        width: 250px;
+    }
+    .footer_ust-blog span{
+        width: 250px;
+    }
+    .footer_ust-twitter p{
+        width: 640px;
+    }
+    .footer_ust-twitter li:last-child{
+        width: 100%;
+    }
+    .footer_ust-twitter li{
+        width: 100%;
+    }
+    .footer_ust-icerik button{
+        right: 50px;
+    }
+    .footer-tag li{
+        float: left;
+        width: auto;
+        margin-right: 5px;
+    }
+    .footer-tag li:last-child{
+        width: auto;
+        margin: 20px 0;
+    }
+    .footer_alt-icerik{
+        width: 100%;
+    }
+    .footer_alt{
+        height: auto;
+    }
+    .footer_alt-icerik p{
+        padding: 0;
+        border: none;
+        display: table;
+        margin: auto;
+        float: none;
+    }
+    
+    .footer_alt-menu{
+        float: none;
+        display: table;
+        margin: auto;
+    }
+    .footer_alt-sosyal{
+        display: table;
+        margin: auto;
+        float: none;
+    }
+    .footer-haberler{
+        width: 90%!important;
+        
+    }
+    
+}
